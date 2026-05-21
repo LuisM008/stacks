@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("stacks")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0880a2c43ea75b9bab73b3e44a50b685cd5243da")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ed4a56ec7fe120b03cfa5e3749a61453f8ccea9e")]
 [assembly: System.Reflection.AssemblyProductAttribute("stacks")]
 [assembly: System.Reflection.AssemblyTitleAttribute("stacks")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
